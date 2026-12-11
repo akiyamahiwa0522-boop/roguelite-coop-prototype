@@ -1,0 +1,1 @@
+{"description":"二人用協力ローグライト v0.1 プロトタイプ（HTML/CSS + Node.js、依存なし）","engines":{"node":">=18"},"main":"server.js","name":"roguelite-coop-prototype","scripts":{"start":"node server.js"},"type":"commonjs","version":"0.3.0","dependencies":{"ws":"^8.23.0"}}

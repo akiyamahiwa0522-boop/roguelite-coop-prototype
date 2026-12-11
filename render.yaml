@@ -1,0 +1,8 @@
+# Render Blueprint: GitHub連携でこのファイルがあると Web Service が1クリックで作れる
+services:
+  - type: web
+    name: roguelite-coop-prototype
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
